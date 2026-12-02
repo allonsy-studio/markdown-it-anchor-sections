@@ -13,7 +13,7 @@
   <img src="https://github.com/allonsy-studio/.github/blob/main/assets/tag-rule.gif" alt="" height="30" />
 </p>
 
-<p align="center"><b>An alternative to `markdown-it-anchor` that wraps content in sections for compatibility with intersection observers.</b></p>
+<p align="center"><b>Markdown headers wrapped in semantic sections with anchor tags.</b></p>
 
 <p align="center">
   <a href="https://www.npmjs.com/package/@allons-y/markdown-it-anchor-sections">
