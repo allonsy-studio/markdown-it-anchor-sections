@@ -13,7 +13,7 @@
   <img src="https://github.com/allonsy-studio/.github/blob/main/assets/tag-rule.gif" alt="" height="30" />
 </p>
 
-<p align="center"><b>An alternative to `markdown-it-anchor` that wraps content in sections for compatibility with intersection observers.</b></p>
+<p align="center"><b>Markdown headers wrapped in semantic sections with anchor tags.</b></p>
 
 <p align="center">
   <a href="https://www.npmjs.com/package/@allons-y/markdown-it-anchor-sections">
@@ -22,8 +22,8 @@
   <a href="https://www.npmjs.com/package/@allons-y/markdown-it-anchor-sections">
     <img src="https://img.shields.io/npm/dw/@allons-y/markdown-it-anchor-sections.svg" alt="NPM downloads" height="20" />
   </a>
-  <a href="https://github.com/allonsy-studio/markdown-it-anchor-sections/actions/workflows/testing.yml">
-    <img src="https://github.com/allonsy-studio/markdown-it-anchor-sections/actions/workflows/testing.yml/badge.svg?branch=main" alt="Tests" height="20" />
+  <a href="https://github.com/allonsy-studio/markdown-it-anchor-sections/actions">
+    <img src="https://img.shields.io/github/check-runs/allonsy-studio/markdown-it-anchor-sections/main" alt="Checks" height="20" />
   </a>
   <a href="https://github.com/allonsy-studio/markdown-it-anchor-sections/blob/main/LICENSE">
     <img src="https://img.shields.io/github/license/allonsy-studio/markdown-it-anchor-sections.svg" alt="License" height="20" />
